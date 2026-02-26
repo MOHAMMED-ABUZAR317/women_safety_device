@@ -1,0 +1,5 @@
+{
+  "name": "GuardianShield",
+  "description": "A safety application that detects sudden impacts and alerts guardians with live location tracking.",
+  "requestFramePermissions": ["geolocation"]
+}
